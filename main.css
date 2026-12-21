@@ -70,3 +70,41 @@ button{
 #tree.placing {
     outline: 3px dashed gold;
 }
+
+#picker {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+#picker input {
+    position: absolute;
+    opacity: 0;
+}
+
+#readBox {
+    background:paleturquoise;
+    colour: rgb(169, 126, 15)
+    padding: 10px;
+}
+
+#dialog {
+    background:paleturquoise;
+    colour: rgb(169, 126, 15)
+    padding: 10px;
+}
+#picker img {
+    width: 56px;
+    height: 56px;
+    padding: 4px;
+    object-fit: contain;
+    border: 6px solid transparent;
+    cursor: pointer;
+    background:rgb(27, 88, 102);
+}
+
+#picker input:checked + img {
+    border-color: rgba(182, 57, 48, 0.545);
+    background: #f09d8e;
+    border-radius: 8px;
+}
